@@ -1,0 +1,43 @@
+/* Pi Design v0.1: proposed values, not official OpenAI tokens. */
+:root {
+  color-scheme: light;
+  --pi-canvas: #fff;
+  --pi-surface: #f3f4f6;
+  --pi-elevated: #e8eaed;
+  --pi-text: #171717;
+  --pi-muted: #5f6368;
+  --pi-border: #d9dce0;
+  --pi-action: #006da8;
+  --pi-on-action: #fff;
+  --pi-danger: #b42318;
+  --pi-focus: #006da8;
+  --pi-font: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --pi-radius-card: 24px;
+  --pi-radius-control: 999px;
+  --pi-radius-sheet: 28px;
+  --pi-space-1: 4px; --pi-space-2: 8px; --pi-space-3: 12px;
+  --pi-space-4: 16px; --pi-space-5: 20px; --pi-space-6: 24px;
+  --pi-space-8: 32px; --pi-space-10: 40px;
+  --pi-touch: 44px;
+  --pi-motion-fast: 100ms; --pi-motion-normal: 200ms; --pi-motion-sheet: 280ms;
+  --pi-ease: cubic-bezier(.2,.8,.2,1);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --pi-canvas: #000; --pi-surface: #1e1e1e; --pi-elevated: #272727;
+    --pi-text: #f5f5f5; --pi-muted: #a3a3a3; --pi-border: #3c3c3c;
+    --pi-action: #00a8ef; --pi-on-action: #000;
+    --pi-danger: #ff6961; --pi-focus: #6bc8ff;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --pi-canvas: #000; --pi-surface: #1e1e1e; --pi-elevated: #272727;
+  --pi-text: #f5f5f5; --pi-muted: #a3a3a3; --pi-border: #3c3c3c;
+  --pi-action: #00a8ef; --pi-on-action: #000;
+  --pi-danger: #ff6961; --pi-focus: #6bc8ff;
+}
+@media (prefers-reduced-motion: reduce) {
+  :root { --pi-motion-fast: 0ms; --pi-motion-normal: 0ms; --pi-motion-sheet: 0ms; }
+}
